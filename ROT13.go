@@ -9,7 +9,7 @@ func encrypt_rot13(s string) string {
 		if character >= 'a' && character <= 'z' {
 			character = 'a' + (character - 'a' + 13) % 26
 		} else if character >= 'A' && character <= 'Z' {
-			character = 'A' + (character - 'a' + 13) % 26 
+			character = 'A' + (character - 'A' + 13) % 26 
 		}
 		encrypted = string(character) + encrypted
 		
