@@ -2,8 +2,11 @@ package main
 
 import ("fmt"
  		"strings"
+		"bufio"
+		"os"
 )
 func getInput() (toEncrypt bool, encoding string, message string) {
+	reader := bufio.NewReader(os.Stdin)
 	var input int	//Select operation input
 	var encryption int //encryption selection input
 
@@ -43,8 +46,8 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 
 	for {
 			fmt.Println("\nEnter the message:")
-			fmt.Scan(&message)
-			message = strings.TrimSpace(message)
+			input,_:= reader.ReadString('\n')
+			message = strings.TrimSpace(input)
 			if message != "" {
 				break
 			}
