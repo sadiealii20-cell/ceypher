@@ -13,7 +13,7 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 		fmt.Scan(&input)
 		
 		if input == 1 {
-			toEncrypt = true
+			toEncrcypt = true
 			break
 		} else if input == 2 {
 			toEncrypt = false
@@ -22,7 +22,7 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 	}
 	
 	for {
-			fmt.Println("Select cypher (1/2):\n")
+			fmt.Println("Select cypher (1-3):\n")
 			fmt.Println("1. ROT13.")
 			fmt.Println("2. Reverse.")
 			fmt.Println("3. Ceasar\n")
