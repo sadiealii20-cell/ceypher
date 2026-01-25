@@ -1,3 +1,5 @@
+package main
+
 func encrypt_reverse(s string) string {
 	var result string
 	

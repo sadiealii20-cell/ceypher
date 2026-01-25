@@ -1,3 +1,5 @@
+package main
+
 func decrypt_reverse(s string) string {
 	var result string
 	
