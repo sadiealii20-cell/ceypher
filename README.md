@@ -1,3 +1,0 @@
-# cypher
-
-group project
