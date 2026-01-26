@@ -12,7 +12,7 @@ func encrypt_rot13(s string) string {
 		} else if character >= 'A' && character <= 'Z' {		// For uppercase letters
 			character = 'A' + (character - 'A' + 13) % 26 
 		} 
-		encrypted = string(character) + encrypted				// Add the processed character to the front of the string
+		encrypted = string(character) + encrypted			// Add the processed character to the front of the string
 		
 	}
 	return encrypted
