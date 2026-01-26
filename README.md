@@ -12,19 +12,21 @@ If user wants to encrypt message: "Hello world!" with ROT13:
 Select operation (1/2):
 Welcome to the Cypher Tool!
 
-Select operation (1/2)
+Select operation (1/2) 
 
 1. Encrypt.
 2. Decrypt.
 
-1(user input)
+*FIRST YOU HAVE TO CHOOSE WHICH OPERATION TO USE*
+
 Select cypher (1-3):
 
 1. ROT13.
 2. Reverse.
 3. Ceasar
 
-1 (user input)
+*THEN CHOOSE WHICH METHOD TO USE*
+*THEN ENTER YOUR MESSAGE*
 
 Enter the message:
 Hello world!
