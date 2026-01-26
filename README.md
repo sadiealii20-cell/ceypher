@@ -25,7 +25,7 @@ Select cypher (1-3):
 2. Reverse.
 3. Ceasar
 
-*THEN CHOOSE WHICH METHOD TO USE*
+*THEN CHOOSE WHICH METHOD TO USE*<br>
 *THEN ENTER YOUR MESSAGE*
 
 Enter the message:
