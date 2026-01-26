@@ -23,7 +23,9 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 		} else if input == 2 {
 			toEncrypt = false
 			break
-		}
+		} else {
+				fmt.Println("Invalid input\n")
+			}
 	}
 	
 	for {
@@ -41,6 +43,8 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 			} else if encryption == 3 {
 				encoding = "ceasar"
 				break
+			} else {
+				fmt.Println("Invalid input\n")
 			}
 	}
 
