@@ -8,9 +8,9 @@
 
 Example:
 
-If user wants to encrypt message: "Hello world!" with ROT13: 
-Select operation (1/2):
-Welcome to the Cypher Tool!
+If user wants to encrypt message: "Hello world!" with ROT13:<br>
+Select operation (1/2):<br>
+Welcome to the Cypher Tool!<br>
 
 Select operation (1/2) 
 
