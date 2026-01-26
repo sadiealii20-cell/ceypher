@@ -7,24 +7,24 @@ import ("fmt"
 )
 func getInput() (toEncrypt bool, encoding string, message string) {
 	reader := bufio.NewReader(os.Stdin)
-	var input int	//Select operation input
-	var encryption int //encryption selection input
 
 	for {
-		fmt.Println("\nWelcome to the Cypher Tool!\n")
 		fmt.Println("Select operation (1/2)\n")
 		fmt.Println("1. Encrypt.")
 		fmt.Println("2. Decrypt.\n")
-		fmt.Scan(&input)
+		input := ""
+		fmt.Scanln(&input)
 		
-		if input == 1 {
+		if input == "1" {
 			toEncrypt = true
 			break
-		} else if input == 2 {
+		} else if input == "2" {
 			toEncrypt = false
 			break
+		} else if len(input) == 0 {
+			fmt.Println("!!!\nNo input! Try again.\n!!!\n")
 		} else {
-				fmt.Println("Invalid input\n")
+				fmt.Println("\n!!!\nInvalid input!!\n!!!\n")				
 			}
 	}
 	
@@ -33,16 +33,19 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 			fmt.Println("1. ROT13.")
 			fmt.Println("2. Reverse.")
 			fmt.Println("3. Ceasar\n")
-			fmt.Scan(&encryption)
-			if encryption == 1 {
+			encryption := ""
+			fmt.Scanln(&encryption)
+			if encryption == "1" {
 				encoding = "rot13"
 				break
-			} else if encryption == 2 {
+			} else if encryption == "2" {
 				encoding = "reverse"
 				break
-			} else if encryption == 3 {
+			} else if encryption == "3" {
 				encoding = "ceasar"
 				break
+			} else if encryption == "" {
+			fmt.Println("!!!\nNo input! Try again.\n!!!\n")
 			} else {
 				fmt.Println("Invalid input\n")
 			}
@@ -54,6 +57,8 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 			message = strings.TrimSpace(input)
 			if message != "" {
 				break
+			} else if input == "" {
+			fmt.Println("No input! Try again.")
 			}
 	}
 	return

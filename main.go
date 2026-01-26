@@ -3,6 +3,7 @@ package main
 import "fmt"
 
 func main() {
+	fmt.Println("\nWelcome to the Cypher Tool!\n")
 	toEncrypt, encoding, message := getInput()
 
 	switch toEncrypt {
